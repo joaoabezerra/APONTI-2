@@ -1,0 +1,12 @@
+ATIVIDADE - TESTE DE SOFTWARE
+
+[1] o que é testar software???
+testar software significa o processo de verificar se o software está funcionando corretamente, sem a presença de bugs (erros), antes que o usuário final os encontre. não significa só “ver se ele está funcionando” - mas também, tentar ativamente quebrar o sistema de formas variadas (EX.: entradas inválidas, casos extremos, uso incorreto), garantindo que ele se comporte bem logo assim.
+[2] por que testar software é importante para o negócio???
+o motivo de testar software ser muito importante para o negócio e o mercado de trabalho pode ser pela capacidade de conectar qualidade técnica com impacto financeiro e reputacional - ou seja, os bugs em reputação custam caro, causando prejuízos diretos, problemas legais (dependendo do setor), além de afetar a confiança da marca.
+[3] o que caracteriza um software com qualidade???
+um software com qualidade caracteriza um funcionamento conforme especificado, além de ser confiável (zero perda de dados e travamentos raríssimos), ter boa performance, ser totalmente seguro e ainda, por cima, ter facilidade na usabilidade e na hora de manter.
+[4] qual o papel do QA (quality assurance) em um negócio???
+o QA (quality assurance) não é só “quem testará no final” - em times ágeis, o QA confirma sua participação desde o início, ajudando a definir critérios de aceite, além de automatizar testes, fazendo com que colabore com os devs (desenvolvedores) para a prevenção de bugs (não só encontrá-los nos testes de software), e garantindo uma qualidade contínua ao longo da construção e do desenvolvimento, não só em uma fase isolada.
+
+
